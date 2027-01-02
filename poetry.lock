@@ -1466,14 +1466,14 @@ filelock = ">=3.15.4"
 
 [[package]]
 name = "python-dotenv"
-version = "1.2.4"
+version = "1.2.5"
 description = "Read key-value pairs from a .env file and set them as environment variables"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "python_dotenv-1.2.4-py3-none-any.whl", hash = "sha256:42269a8a5b3fd54ffa6f3d84b18abed50064717576b4ecf03dc4a55d8aa04fdc"},
-    {file = "python_dotenv-1.2.4.tar.gz", hash = "sha256:f0d53e69935a851c0dcc78f3ab7aaccd8cabef0b92382b576b824212902873c0"},
+    {file = "python_dotenv-1.2.5-py3-none-any.whl", hash = "sha256:073c49d7fb901a4825ab4a42bb8c4b18e1a13b7b920344888a6f40dc1f9ae300"},
+    {file = "python_dotenv-1.2.5.tar.gz", hash = "sha256:1167a9181eac99aaee333b23145ef2c9c4f616bb079738aa7f4ccd2bbcaac245"},
 ]
 
 [package.extras]
@@ -1685,14 +1685,14 @@ files = [
 
 [[package]]
 name = "spotipy"
-version = "2.26.0"
+version = "2.26.1"
 description = "A light weight Python library for the Spotify Web API"
 optional = false
-python-versions = ">3.8"
+python-versions = ">=3.8"
 groups = ["main"]
 files = [
-    {file = "spotipy-2.26.0-py3-none-any.whl", hash = "sha256:2726854ddfa0e5624aada592e737832ec75bdc00ae12c102779f8bd995329d49"},
-    {file = "spotipy-2.26.0.tar.gz", hash = "sha256:df6a25d8209072efa8cea165608ee644884e3804f8762b6d8e06ca1a5c7f8a63"},
+    {file = "spotipy-2.26.1-py3-none-any.whl", hash = "sha256:cf10f2dac85868a400d3da0b60d7ca53dcb65ff42b2eef67a8a9342bf7dff648"},
+    {file = "spotipy-2.26.1.tar.gz", hash = "sha256:e35b423ac1b60d0e47a5ed83d89d8f6f76c48dbc8c3b8ca7781dbc1624434c94"},
 ]
 
 [package.dependencies]
